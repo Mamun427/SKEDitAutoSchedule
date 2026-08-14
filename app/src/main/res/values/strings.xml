@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">AutoSchedule</string>
+    <string name="accessibility_service_description">Enables AutoSchedule to automate scheduled messaging across approved channels with explicit user consent.</string>
+    <string name="notification_channel_scheduler_name">Scheduled Actions</string>
+    <string name="notification_channel_scheduler_desc">Notifications for upcoming and executed scheduled actions</string>
+    <string name="notification_channel_alerts_name">Confirmation Alerts</string>
+    <string name="notification_channel_alerts_desc">Interactive confirmation alerts before sending scheduled messages</string>
+</resources>
